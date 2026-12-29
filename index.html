@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Play browser games and watch three short gameplay films by Foldleaf Motion."><title>Foldleaf Motion — Play</title>
+<style>
+*{box-sizing:border-box}body{background:#fbfaf7;color:#151614;font-family:Arial,'Microsoft YaHei',sans-serif;margin:0}button,a{cursor:pointer;font:inherit;color:inherit;touch-action:manipulation}button{border:0;background:transparent;padding:0}a{text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px}button:hover{opacity:.78}button:focus-visible,a:focus-visible,video:focus-visible{outline:3px solid #127e78;outline-offset:5px}main{width:min(91%,1380px);margin:auto}nav,header,.row,figure,footer{display:flex;justify-content:space-between;align-items:center}header,footer{border-bottom:2px solid;height:78px}.sign{font-weight:850;letter-spacing:-.055em;font-size:25px;display:flex;align-items:center;gap:11px}.sign svg{width:33px;height:31px}nav{gap:2.5vw;font-size:14px;font-weight:bold}nav button{padding:8px 12px;border:1px solid;border-radius:30px}figure{display:grid;grid-template-columns:.9fr 2.04fr;gap:4.3%;margin:38px 0 23px}h1,h2,p,figure,h3{margin-left:0;margin-right:0}small,.tag{font:700 12px 'Courier New',monospace;letter-spacing:.06em}.tag{display:flex;align-items:center;gap:8px}.tag:before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:#191b1b}
+h1{font-size:clamp(44px,5.55vw,94px);letter-spacing:-.067em;margin-top:21px;line-height:.96;margin-bottom:22px}html:lang(zh) h1{font-size:clamp(40px,4.3vw,74px);line-height:1.12;letter-spacing:-.04em}html:lang(zh) h3,html:lang(zh) h2{letter-spacing:0}p{font-size:clamp(15px,1.22vw,19px);line-height:1.5;color:#4a4b47;max-width:35ch}html:lang(zh) p{line-height:1.8}.movie{background:#172024;border-radius:12px;overflow:hidden;position:relative;align-self:center;aspect-ratio:16/9;min-width:0}video{display:block;width:100%;height:100%;object-fit:contain}.movie>button{display:grid;place-items:center;color:#fff;position:absolute;inset:0;width:100%;height:100%;background:linear-gradient(transparent 65%,#0004)}.movie button:hover{opacity:1}.movie i{display:grid;place-items:center;width:74px;height:74px;border-radius:50%;background:#ffffffed;color:black;font:700 27px Arial;padding-left:4px;box-shadow:0 4px 27px #0003}.movie>button:hover i{transform:scale(1.08)}.movie button[hidden]{display:none}.movie b{position:absolute;bottom:19px;left:20px;background:#151614e8;padding:8px 12px;font-size:12px;border-radius:20px}#go{margin-top:13px;border-bottom:1px solid;padding-bottom:4px;font-weight:700}
+#films{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid #ccc}.pick{display:flex;align-items:center;gap:15px;padding:16px 12px 17px 0;text-align:left;border-top:3px solid #ccc;opacity:.67}.pick[aria-pressed=true],.pick:hover{border-top-color:currentColor;opacity:1}.pick img{width:clamp(70px,6vw,100px);aspect-ratio:1.76;object-fit:cover;border-radius:5px}.pick strong{font-size:clamp(15px,1.4vw,22px);letter-spacing:-.02em}.pick small{display:block;font-weight:400;color:#555;margin-top:5px}.row{margin:58px 0 19px;align-items:baseline}h2{font-size:clamp(27px,3.45vw,52px);letter-spacing:-.052em;margin:0}#games{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}#games a{display:block}#games a:hover{text-decoration:none}#games a:hover h3{text-decoration:underline;text-underline-offset:4px}#games img{width:100%;aspect-ratio:1.63;object-fit:cover;border-radius:9px;display:block;background:#e0dfd7}h3{display:flex;justify-content:space-between;font-size:24px;margin:15px 0 6px;letter-spacing:-.045em}#games p{font-size:15px;margin:0}footer{border-top:1px solid;margin-top:62px;border-bottom:0;font-size:13px;color:#454444}.tag,#games small{line-height:1.5}
+@media(max-width:930px){figure{grid-template-columns:1fr 1.6fr;gap:3%;margin:25px 0 19px}h1{font-size:46px}.tag,.pick small{font-size:11px}.row{margin-top:40px}.pick{gap:9px}.pick img{width:64px}#games{gap:16px}h3{font-size:20px}}
+@media(max-width:735px){html:lang(zh) h1,h1{font-size:clamp(36px,9vw,50px);margin:12px 0;line-height:1.09}.sign{font-size:19px;gap:6px}.sign svg{width:25px}nav{gap:14px;font-size:12px}header{height:63px}nav button{padding:6px 8px}figure{display:flex;flex-direction:column;align-items:stretch;gap:17px}.movie{width:100%}.movie i{height:53px;width:53px;font-size:21px}.movie b{left:12px;bottom:12px;font-size:10px;padding:6px 9px}p{margin:0;max-width:none}.tag{font-size:11px}#go{display:none}.pick{display:block;padding:12px 4px 13px}.pick img{width:100%;margin-bottom:5px}.pick strong{font-size:14px}.pick small{font-size:10px;letter-spacing:0}#games{grid-template-columns:1fr;gap:26px}h3{font-size:23px;margin-top:10px}.row{margin:31px 0 17px}.row small{font-size:10px;text-align:right;max-width:33%}footer{margin:34px 0 0;height:68px;font-size:11px}nav>a:first-child{display:none}}
+@media(max-width:380px){.sign{font-size:16px}nav{gap:8px}.pick strong{font-size:12px}.row h2{font-size:24px}footer{font-size:10px}}
+</style></head>
+<body><main>
+<header><a class="sign" href="./"><svg aria-hidden="true" viewBox="0 0 33 30"><path d="M1 29V9L17 0V20Z M18 9L33 0V11L18 20Z M18 22L31 14Q30 29 18 28Z"/></svg>Foldleaf Motion</a><nav><a id="watch" href="#featured">Watch</a><a id="play" href="#playable">Play online</a><button id="lang" lang="zh">中文</button></nav></header>
+<figure id="featured">
+<figcaption><span class="tag" id="type"></span><h1 id="name"></h1><p id="story"></p><button id="go"></button></figcaption>
+<div class="movie"><video preload="none" playsinline id="player" muted></video><button id="cover"><i aria-hidden="true">▶</i><b id="duration"></b></button></div>
+</figure>
+<div id="films" role="group" aria-label="Game films"></div>
+<section id="playable"><div class="row"><h2 id="playTitle"></h2><small id="try"></small></div><div id="games"></div></section>
+<footer><span>© 2026 Foldleaf Motion</span><a id="source" href="https://github.com/caeser-liu/wakekeeper-godot">Wakekeeper · Godot source ↗</a></footer>
+</main>
+<script>
+const films=[
+ ['lantern',26,'Lantern Orchard','萤果温室','Tower defence','塔防','Switch the tracks before the swarm reaches the fork. A drop of dew turns an ember into a burst of steam. Keep the last lantern burning through eight waves.','虫群抵达岔口前，先扳动路标。让露水沾上甲壳，再用炭花引爆。守住八波来客，护住温室最后一盏果灯。'],
+ ['citrus',15,'Citrus Quay','橘港快邮','Time trial','跑酷竞速','A parcel has 75 seconds to catch the last boat. Roll down the slopes, flatten under the sorter and chain stamps for one last burst of speed.','离末班船只剩 75 秒。滚下斜坡，压扁钻过分拣机，再收集一串邮戳，争取最后一次加速。'],
+ ['wake',22,'Wakekeeper','回潮灯','Arcade shooter','弹幕射击','Your boat leaves a two-second trail. Pull it back to clear nearby bullets. The lightning columns stay where they are, so plan the turn first.','小艇留下两秒航迹。发动回潮可收走航迹旁的弹体，雷柱依旧留在原地。先看好下一次转向。']
+]
+const cards=[
+ ['herring-sound','harbour','Herring Sound','航邮海湾','Pilot a launch or read the chart. Deliver three letters before the last connection.','开船或看海图。在末班船离港前，送完三封信。'],
+ ['swift-cinema','cinema','Swift Cinema','雨燕影社','Run two screens for seven nights. Can you save a local cinema? In Chinese.','两间影厅，七夜经营。为街角影院拿到下一季的续约。'],
+ ['driftarium','medusa','Medusa','浮游光室','Orbit a luminous jellyfish. Peel away four layers of a moving point sculpture.','环绕发光水母，逐层显隐这座由六万多粒光点构成的动态雕塑。']
+]
+let url=new URL(location.href),zh=url.searchParams.get('lang')==='zh'
+let sel=Math.max(0,films.findIndex(k=>k[0]===url.searchParams.get('film')))
+const $=id=>document.getElementById(id),p=$('player'),tr=(a,b)=>zh?b:a
+function population(replace=true){
+ const f=films[sel],i=+zh
+ document.documentElement.lang=zh?'zh':'en'
+ document.title=f[2+i]+' · Foldleaf Motion'
+ $('lang').textContent=tr('中文','EN')
+ $('watch').textContent=tr('Watch','实机')
+ $('play').textContent=tr('Play online','在线试玩')
+ $('type').textContent='0'+(sel+1)+' / 03   ·   GODOT   ·   '+f[4+i].toUpperCase()
+ $('name').textContent=f[2+i]
+ $('story').textContent=f[6+i]
+ $('go').textContent=tr('Watch gameplay','观看实机')+'　↗'
+ $('duration').textContent=tr('Gameplay','游戏实录')+'  ·  0:'+f[1]
+ $('cover').setAttribute('aria-label',tr('Play ','播放')+f[2+i])
+ p.setAttribute('aria-label',f[2+i])
+ if(replace){p.pause();p.controls=false;p.src=f[0]+'.mp4';p.poster=f[0]+'.jpg';$('cover').hidden=false;p.load()}
+ $('films').innerHTML=films.map((z,k)=>'<button class="pick" aria-pressed="'+(k===sel)+'"><img src="'+z[0]+'.jpg" alt=""><div><strong>'+z[2+i]+'</strong><small>'+z[4+i]+' · 0:'+z[1]+'</small></div></button>').join('')
+ document.querySelectorAll('.pick').forEach((e,k)=>e.onclick=()=>{sel=k;seturl();population();document.querySelectorAll('.pick')[k].focus({preventScroll:true})})
+ $('playTitle').textContent=tr('Play in your browser','打开就能玩')
+ $('try').textContent=tr('NO INSTALL · NO SIGN-IN','无需下载或登录')
+ $('games').innerHTML=cards.map(c=>'<a href="https://caeser-liu.github.io/'+c[0]+'/'+(c[0]==='driftarium'&&!zh?'?lang=en':'')+'"><img src="'+c[1]+'.jpg" alt="" loading="lazy"><h3>'+c[2+i]+' <span>↗</span></h3><p>'+c[4+i]+'</p></a>').join('')
+ $('source').textContent=tr('Wakekeeper · Godot source ↗','回潮灯 · 查看源代码 ↗')
+}
+function seturl(){url.searchParams.set('lang',zh?'zh':'en');url.searchParams.set('film',films[sel][0]);url.hash='';try{history.replaceState(null,'',url.href)}catch{}}
+function start(){p.controls=true;$('cover').hidden=true;p.play().catch(()=>{p.controls=true})}
+$('cover').onclick=$('go').onclick=start
+$('lang').onclick=()=>{zh=!zh;seturl();population(false)}
+p.onended=()=>{p.controls=false;$('cover').hidden=false}
+population()
+</script></body></html>
